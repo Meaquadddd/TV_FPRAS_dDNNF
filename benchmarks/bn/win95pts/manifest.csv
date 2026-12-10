@@ -1,0 +1,2 @@
+instance,circuit,n_vars
+weights.csv,circuit.nnf,1300
